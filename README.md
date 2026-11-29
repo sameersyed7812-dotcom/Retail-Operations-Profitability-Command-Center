@@ -10,6 +10,7 @@ Understand customer segments and regional distribution.
 Monitor product categories and inventory levels.
 Evaluate order status and shipping delays.
 Support business decisions through interactive visualizations.
+
 📂 Dataset Description
 The project uses an Excel dataset containing three interconnected tables.
 
