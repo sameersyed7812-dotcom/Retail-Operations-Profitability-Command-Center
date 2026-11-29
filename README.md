@@ -1,3 +1,4 @@
+
 # 📊 Retail Operations & Profitability Dashboard
 
 An interactive **Power BI Dashboard** designed to analyze retail sales performance, customer behavior, inventory levels, and operational efficiency. This project transforms raw retail data into meaningful business insights to support data-driven decision-making.
@@ -107,6 +108,8 @@ Retail-Operations-Dashboard/
 - Converting raw data into meaningful insights.
 - Understanding retail sales and inventory operations.
 
+
+
 ## 👨‍💻 Author
 
 **Syed Sameer**
@@ -118,3 +121,6 @@ GitHub: [Visit My GitHub Profile](https://github.com/sameersyed7812-dotcom)
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback.
+
+
+<img width="1563" height="768" alt="Screenshot 2026-11-29 222604" src="https://github.com/user-attachments/assets/b150184c-e400-4b1f-b4a6-6848c62c2f8e" />
