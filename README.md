@@ -1,4 +1,6 @@
 
+# Project Title
+
 # 📊 Retail Operations & Profitability Dashboard
 
 An interactive **Power BI Dashboard** designed to analyze retail sales performance, customer behavior, inventory levels, and operational efficiency. This project transforms raw retail data into meaningful business insights to support data-driven decision-making.
@@ -56,11 +58,17 @@ The project uses an Excel dataset containing three interconnected tables.
 ### 1. Executive Summary
 Provides an overall overview of retail business performance and key business metrics.
 
+<img width="1563" height="768" alt="Screenshot 2026-11-29 222604" src="https://github.com/user-attachments/assets/b150184c-e400-4b1f-b4a6-6848c62c2f8e" />
+
 ### 2. Customer & Sales Insights
 Focuses on customer information, sales performance, customer segments, and regional analysis.
 
+<img width="1516" height="757" alt="Screenshot 2026-11-29 222628" src="https://github.com/user-attachments/assets/cc44cd2c-6301-4791-b540-18b886ec7cab" />
+
 ### 3. Inventory & Operations
 Provides insights into product inventory, stock levels, order status, and shipping operations.
+
+<img width="1575" height="752" alt="Screenshot 2026-11-29 222652" src="https://github.com/user-attachments/assets/631c35bf-0bb6-495a-993f-c98d3a4c5351" />
 
 ## 🛠️ Tools & Technologies
 
@@ -120,7 +128,4 @@ GitHub: [Visit My GitHub Profile](https://github.com/sameersyed7812-dotcom)
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
 
-
-<img width="1563" height="768" alt="Screenshot 2026-11-29 222604" src="https://github.com/user-attachments/assets/b150184c-e400-4b1f-b4a6-6848c62c2f8e" />
